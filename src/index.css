@@ -1,14 +1,14 @@
 ﻿:root {
-  --fondo: #fffaf5;
+  --fondo: #f4f7fb;
   --superficie: #ffffff;
-  --fondo-suave: #f6eaf0;
-  --primario: #74344f;
-  --primario-hover: #542339;
-  --acento: #b75c7c;
-  --rosa: #efd1dc;
-  --texto: #352832;
-  --texto-suave: #70616a;
-  --borde: #e9d6df;
+  --fondo-suave: #eaf0f8;
+  --primario: #174ea6;
+  --primario-hover: #123b7a;
+  --acento: #d98a00;
+  --rosa: #fff1cc;
+  --texto: #172033;
+  --texto-suave: #5d6b82;
+  --borde: #d9e2ef;
   font-family: 'Segoe UI', Arial, sans-serif;
   color: var(--texto);
   background: var(--fondo);
@@ -28,4 +28,3 @@ img { display: block; max-width: 100%; }
 :focus-visible { outline: 3px solid var(--acento); outline-offset: 4px; }
 section[id] { scroll-margin-top: 24px; }
 ::selection { background: var(--rosa); color: var(--texto); }
-

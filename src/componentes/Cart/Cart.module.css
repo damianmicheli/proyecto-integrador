@@ -1,0 +1,41 @@
+.encabezado { display: flex; align-items: center; justify-content: space-between; gap: 24px; flex-wrap: wrap; margin-bottom: 32px; }
+.etiqueta { color: var(--primario); font-size: .7rem; font-weight: 700; letter-spacing: .15em; margin-bottom: 8px; }
+.encabezado h1, .vacio h1 { font-size: clamp(2rem, 4vw, 2.8rem); font-weight: 500; }
+.encabezado p:not(.etiqueta), .suave, .vacio p { color: var(--texto-suave); }
+.enlace { font-size: .9rem; font-weight: 600; text-underline-offset: 4px; }
+.contenedor { display: grid; grid-template-columns: minmax(0, 1fr) 320px; gap: 28px; align-items: start; }
+.lista { display: grid; gap: 16px; }
+.tarjeta { display: flex; align-items: center; gap: 20px; padding: 20px; border: 1px solid var(--borde); border-radius: 20px; background: var(--superficie); box-shadow: 0 6px 20px #4e263b08; }
+.foto { flex-shrink: 0; width: 110px; height: 110px; border-radius: 14px; overflow: hidden; background: var(--fondo-suave); }
+.foto img { width: 100%; height: 100%; object-fit: cover; }
+.datos { flex: 1; min-width: 0; }
+.datos h2 { font-size: 1.25rem; line-height: 1.3; overflow-wrap: anywhere; margin-bottom: 8px; }
+.datos h2 a { color: var(--texto); text-decoration: none; }
+.datos h2 a:hover { color: var(--primario); text-decoration: underline; }
+.suave { font-size: .85rem; }
+.cantidad { display: inline-flex; align-items: center; gap: 12px; margin-top: 10px; padding: 4px; border-radius: 999px; background: var(--fondo-suave); color: var(--primario); font-size: .9rem; font-weight: 600; }
+.cantidad button { width: 32px; height: 32px; border: 0; border-radius: 50%; background: var(--superficie); color: var(--primario); font-size: 1.1rem; }
+.cantidad button:disabled { opacity: .4; cursor: not-allowed; }
+.acciones { display: grid; justify-items: end; gap: 14px; }
+.subtotal { font-weight: 700; color: var(--primario); font-size: 1.15rem; white-space: nowrap; }
+.eliminar { border: 0; background: transparent; color: var(--texto-suave); padding: 8px; text-decoration: underline; text-underline-offset: 3px; font-size: .85rem; }
+.eliminar:hover { color: var(--primario); }
+.resumen { padding: 28px; border: 1px solid var(--borde); border-radius: 20px; background: var(--superficie); }
+.resumen h2 { font-size: 1.4rem; margin-bottom: 24px; }
+.linea, .total { display: flex; justify-content: space-between; gap: 16px; }
+.linea { color: var(--texto-suave); font-size: .9rem; }
+.total { border-top: 1px solid var(--borde); padding-top: 20px; margin-top: 20px; align-items: center; }
+.total strong { color: var(--primario); font-size: 1.5rem; }
+.vaciar { width: 100%; margin-top: 24px; padding: 12px; border: 1px solid var(--borde); border-radius: 999px; background: var(--fondo-suave); color: var(--primario); font-weight: 600; }
+.vaciar:hover { background: var(--rosa); }
+.vacio { display: grid; justify-items: center; gap: 16px; text-align: center; padding: 48px 16px; }
+.icono { display: grid; place-items: center; width: 72px; height: 72px; background: var(--fondo-suave); color: var(--primario); border-radius: 50%; font-size: 2.5rem; }
+.boton { margin-top: 8px; padding: 12px 24px; border-radius: 999px; background: var(--primario); color: white; font-weight: 600; text-decoration: none; }
+.boton:hover { background: var(--primario-hover); }
+@media (max-width: 900px) { .contenedor { grid-template-columns: 1fr; } }
+@media (max-width: 540px) {
+    .tarjeta { flex-wrap: wrap; padding: 16px; gap: 16px; }
+    .foto { width: 80px; height: 80px; }
+    .acciones { width: 100%; display: flex; align-items: center; justify-content: space-between; padding-top: 12px; border-top: 1px solid var(--borde); }
+    .resumen { padding: 24px; }
+}

@@ -3,32 +3,32 @@
     "id": 1,
     "nombre": "Valentina Fernández",
     "email": "vfernandez@gmail.com",
-    "puesto": "Jefa de cocina",
-    "foto": "/images/valentina.jpg",
-    "descripcion": "Organiza el menú y coordina la preparación de cada plato con el sabor de la comida casera."
+    "puesto": "Coordinadora de soporte técnico",
+    "foto": "https://images.unsplash.com/photo-1580489944761-15a19d654956?w=400&h=400&fit=crop&crop=faces",
+    "descripcion": "Te asesora para elegir la computadora o el equipo electrónico que mejor se adapte a tus necesidades y presupuesto."
   },
   {
     "id": 2,
     "nombre": "Martín Bianchi",
     "email": "mbianchi@gmail.com",
-    "puesto": "Cocinero",
-    "foto": "/images/martin.jpg",
-    "descripcion": "Prepara nuestros platos salados y cuida cada detalle para que disfrutes de una comida rica y abundante."
+    "puesto": "Técnico en hardware",
+    "foto": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=400&h=400&fit=crop&crop=faces",
+    "descripcion": "Conoce en detalle componentes y hardware, y te ayuda a comparar opciones para armar o actualizar tu PC."
   },
   {
     "id": 3,
     "nombre": "Sofía Martínez",
     "email": "smartinez@gmail.com",
-    "puesto": "Pastelera",
-    "foto": "/images/sofia.jpg",
-    "descripcion": "Prepara postres y dulces caseros para darle un cierre especial a cada comida."
+    "puesto": "Especialista en armado de PC",
+    "foto": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=400&h=400&fit=crop&crop=faces",
+    "descripcion": "Te ayuda a elegir una PC a medida, con los componentes adecuados para oficina, estudio o gaming."
   },
   {
     "id": 4,
     "nombre": "Lucas González",
     "email": "lgonzalez@gmail.com",
-    "puesto": "Ayudante de cocina",
-    "foto": "/images/lucas.jpg",
-    "descripcion": "Prepara los ingredientes y acompaña al equipo en la elaboración y presentación de cada pedido."
+    "puesto": "Asesor de productos electrónicos",
+    "foto": "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=400&h=400&fit=crop&crop=faces",
+    "descripcion": "Te orienta para encontrar notebooks, monitores y periféricos compatibles con tu equipo y tu forma de trabajar."
   }
 ]

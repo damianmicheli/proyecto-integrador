@@ -1,33 +1,56 @@
-﻿import './App.css';
+import './App.css';
 import { Layout } from './layout/Layout';
 import { ItemListContainer } from './componentes/ItemListContainer/ItemListContainer';
-import FormularioContainer from './componentes/FormularioContainer/FormularioContainer';
+import { Routes, Route, Link } from 'react-router-dom';
+import { EquipoContainer } from './componentes/Equipo/EquipoContainer/EquipoContainer';
+import ItemDetalle from './componentes/ItemDetalle/ItemDetalle';
+import Cart from './componentes/Cart/Cart';
+import Gestion from './componentes/Gestion/Gestion';
+import Autenticacion from './componentes/Autenticacion/Autenticacion';
+import RutaProtegida from './componentes/Autenticacion/RutaProtegida';
 
 function App() {
   return (
-    <Layout>
-      <section className="portada" aria-labelledby="titulo-portada">
-        <div className="portadaTexto">
-          <p className="antetitulo">HECHO EN CASA, PARA VOS</p>
-          <h1 id="titulo-portada">El sabor de casa,<br /><em>en cada bocado.</em></h1>
-          <p>Pizza, hamburguesas y ensaladas para disfrutar sin ponerte a cocinar. Elegí tu favorito y dale sabor a tu día.</p>
-          <a className="botonMenu" href="#nuestra-comida">Explorar el menú <span aria-hidden="true">↗</span></a>
-        </div>
-        <div className="portadaFoto">
-          <img src="/images/pizza.jpg" alt="Pizza artesanal con tomate y queso" fetchPriority="high" />
-          <span className="notaFoto">Un clásico que siempre dan ganas de repetir.</span>
-        </div>
-      </section>
-      <section id="nuestra-comida" aria-label="Nuestra comida" className="menu">
-        <p className="antetitulo">¿QUÉ TENÉS GANAS DE COMER?</p>
-        <ItemListContainer json="/data/productos.json" Mensaje="Nuestros platos favoritos" />
-      </section>
-      <details className="gestion">
-        <summary>Agregar un plato al catálogo</summary>
-        <FormularioContainer />
-      </details>
-    </Layout>
-  );
+    <Routes>
+      <Route element={<Layout />}>
+        <Route path="/" element={
+          <>
+            <section className="portada">
+              <div className="portadaTexto">
+                <p className="antetitulo">COMPUMARKET</p>
+                <h1>Todo para tu mundo <em>digital.</em></h1>
+                <p>Computadoras, componentes y periféricos para trabajar, estudiar y jugar.</p>
+                <Link className="botonMenu" to="/productos">Explorar productos →</Link>
+              </div>
+              <div className="portadaFoto">
+                <img src="https://images.unsplash.com/photo-1587202372775-e229f172b9d7?auto=format&fit=crop&w=900&q=80" alt="Computadora gamer y componentes" />
+              </div>
+            </section>
+            <section id="productos-destacados" className="menu">
+              <ItemListContainer soloOfertas Mensaje="Productos en oferta" />
+            </section>
+            <section id="nosotros" className="menu">
+              <EquipoContainer Mensaje="Nuestro equipo" />
+            </section>
+          </>
+        } />
+        <Route path="/productos" element={<ItemListContainer Mensaje="Nuestros productos" />} />
+        <Route path="/nosotros" element={<EquipoContainer
+
+          Mensaje={"Nuestro Equipo"} />} />
+        <Route path="/login" element={<Autenticacion key="login" />} />
+        <Route path="/registro" element={<Autenticacion key="registro" registro />} />
+        <Route element={<RutaProtegida />}>
+          <Route path="/gestion" element={<Gestion />} />
+        </Route>
+
+        <Route path="/productos/:id" element={<ItemDetalle />} />
+
+         <Route path="/carrito" element={<Cart/>} /> 
+
+        <Route path="*" element={<h1>Pagina no encontrada</h1>} />
+      </Route>
+    </Routes>);
+
 }
 export default App;
-
